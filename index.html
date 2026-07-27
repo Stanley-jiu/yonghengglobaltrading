@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yong Heng Global Trading</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f8f9fa; }
+        header { background: white; color: black; padding: 20px; text-align:left; display:flex; align-items: center; justify-content: space-between; }
+        nav a { color: black; margin: 0 15px; text-decoration: none; font-size: 20px; }
+        .hero { padding: 30px; text-align: center; background: lightgray; }
+        .services { display: flex; justify-content: center; gap: 20px; padding: 40px; }
+        .card { background: white; padding: 20px; width: 250px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+        footer { background: #343a40; color: white; text-align: center; padding: 15px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div style="display: flex; align-items: center;">
+        <img src="logo.png" alt="" width="220" height="200">
+        
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="aboutus.html">About</a>
+        <a href="contactus.html">Contact</a>
+    </nav>
+</header>
+
+
+<div class="hero"> 
+    <p style="font-size: 20px;"><b>Welcome to Yong Heng Global Trading</b> <br><br>
+        We specialized offers affordable and quality chair to make everyday sitting comfortably and more enjoyable.</p>
+</div>
+
+<style>
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        padding: 40px;
+    }
+    
+    .product-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+    
+    .product-card:hover {
+        transform: translateY(-5px);
+    }
+    
+    .product-card img {
+        max-width:"100%"; 
+        max-height:"100%";
+        object-fit: cover;
+    }
+    
+    .product-name {
+        font-size: 16px;
+        margin: 10px 0 5px;
+        font-weight: bold;
+    }
+    
+    .product-price {
+        color: green;
+        margin-bottom: 15px;
+    }
+    </style>
+    
+    <section>
+        <h2 style="color:darkblue; font-size: 30px; text-align: center;" ><b>New Arrivals</b></h2>
+        <div class="products">
+            
+            <div class="product-card">
+                <img src="Office.jpeg" alt="" width="230" height="250">
+                <div class="product-name"><br>Office Chair</div>
+                <p>Mid Back Adjustable</p>
+                <div class="product-price">RM139</div>
+            </div>
+    
+            <div class="product-card">
+                <img src="Dining.jpeg" alt="" width="235" height="250" >
+                <div class="product-name"><br>Dining Chair</div>
+                <p>PU Leather Dining Chair</p>
+                <div class="product-price">RM69</div>
+            </div>
+
+            <div class="product-card">
+                <img src="Swing.jpeg" alt="" width="240" height="250">
+                <div class="product-name"><br>Swing Chair</div>
+                <p>Comfort, Relax Chair</p>
+                <div class="product-price">RM159</div>
+            </div>
+    
+            <div class="product-card">
+                <img src="Ergonomic.jpeg" alt="" width="235" height="250">
+                <div class="product-name"><br>Ergonomic Chair</div>
+                <p>145 Degree / Foldable footrest </p>
+                <div class="product-price">RM209</div>
+            </div>
+    
+            <div class="product-card">
+                <img src="plastic.jpeg" alt="" width="250" height="250">
+                <div class="product-name"><br>Plastic Chair</div>
+                <p>Easy Storage</p>
+                <div class="product-price">RM29</div>
+            </div>
+    
+            <div class="product-card">
+                <img src="outdoor.jpeg" alt="" width="250" height="250">
+                <div class="product-name"><br>Portable Outdoor Chair</div>
+                <p>Multifuctional Outdoor Chair</p>
+                <div class="product-price">RM129</div>
+            </div>
+    
+    
+        </div>
+    </section>
+
+    <!--benefit开头-->
+    <style>
+        .why-section {
+            padding: 60px 20px;
+            background: #f8f9fa;
+            text-align: center;
+        }
+        
+        .why-title {
+            font-size: 34px;
+            margin-bottom: 40px;
+            font-weight: bold;
+        }
+        
+        .why-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 25px;
+            max-width: 900px;
+            margin: auto;
+        }
+        
+        .why-box {
+            flex: 1 1 300px;
+            max-width: 350px;
+            padding: 30px;
+            border-radius: 15px;
+            color: rgb(255, 255, 255);
+            text-align: left;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        
+        .why-box:hover {
+            transform: translateY(-8px);
+        }
+        
+        /* 不同颜色 */
+        .box1 {
+            grid-column: 1;
+            grid-row: 1;
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);;
+        }
+
+        .box2 {
+            grid-column: 2;
+            grid-row: 2;
+            margin-top: 0px; /* 往下错开 */
+            background: linear-gradient(135deg, #fddb92, #d1fdff);
+        }
+
+        .box3 {
+            grid-column: 1;
+            grid-row: 3;
+            background: linear-gradient(135deg, #a8edea, #fed6e3);
+        }
+        
+        .why-icon {
+            font-size: 35px;
+        }
+        
+        .why-box h3 {
+            margin-top: 15px;
+            font-size: 22px;
+        }
+        
+        .why-box p {
+            margin-top: 15px;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+        </style>
+        
+        <section class="why-section">
+            <h2 class="why-title" style=color:darkblue>Why Choose Us?</h2>
+        
+            <div class="why-container">
+        
+                <!-- BOX 1 -->
+                <div class="why-box box1">
+                    <h3 style=color:darkblue><b>Premium Quality Chair</b></h3>
+                    <p style="color:rgba(32,32,121,0.537); font-size:18px;">
+                       We provide durable and reliable chairs designed for everyday use. 
+                       <br><br>
+                       Our items combine functionality with modern style to upgrade your sitting experience.
+                    </p>
+                </div>
+        
+                <!-- BOX 2 -->
+                <div class="why-box box2">
+                    <h3 style=color:darkblue><b>Affordable Prices</b></h3>
+                    <p style="color:rgba(32,32,121,0.537); font-size:18px;">
+                        Enjoy high-quality chair without overspending. 
+                        <br><br>
+                        We carefully select products that offer great value for every customer needs.
+                    </p>
+                </div>
+        
+                <!-- BOX 3 -->
+                <div class="why-box box3">
+                    <h3 style=color:darkblue><b>Fast & Secure Delivery</b></h3>
+                    <p style="color:rgba(32,32,121,0.537); font-size:18px;" >
+                       Your orders are packed carefully and shipped quickly to ensure they arrive in perfect condition. 
+                       <br><br>
+                       We aim to make your shopping experience smooth and worry-free.
+                    </p>
+                </div>
+        
+            </div>
+        </section>
+        <!--benefit的结尾-->
+
+        <!--Testimonial开头-->
+        <style>
+            .testimonial-section {
+                padding: 60px 20px;
+                background: #f8f9fa;
+                text-align: center;
+            }
+            
+            .testimonial-title {
+                font-size: 32px;
+                margin-bottom: 40px;
+                font-weight: bold;
+            }
+            
+            .slider {
+                max-width: 600px;
+                margin: auto;
+                overflow: hidden;
+                position: relative;
+            }
+            
+            .slides {
+                display: flex;
+                transition: transform 0.5s ease-in-out;
+            }
+            
+            .slide {
+                min-width: 100%;
+                box-sizing: border-box;
+                padding: 30px;
+                color: black;
+            }
+            
+            .testimonial-box {
+                background: #f9c785;
+                border-radius: 12px;
+                padding: 25px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            }
+            
+            .testimonial-text {
+                font-style: italic;
+                margin-bottom: 15px;
+            }
+            
+            .testimonial-name {
+                font-weight: bold;
+                color: black;
+            }
+            </style>
+            
+            <section class="testimonial-section">
+                <h2 class="testimonial-title" >What Our Customers Comment...</h2>
+            
+                <div class="slider">
+                    <div class="slides" id="slides">
+            
+                        <!-- Testimonial 1 -->
+                        <div class="slide">
+                            <div class="testimonial-box">
+                                <p class="testimonial-text">“Great quality products and the packaging was very secure.”</p>
+                                <div class="testimonial-name">— Ethan Lee</div>
+                            </div>
+                        </div>
+            
+                        <!-- Testimonial 2 -->
+                        <div class="slide">
+                            <div class="testimonial-box">
+                                <p class="testimonial-text">“I love the modern design and affordable prices. The delivery was also faster than expected.”</p>
+                                <div class="testimonial-name">— Chloe Tan</div>
+                            </div>
+                        </div>
+            
+                        <!-- Testimonial 3 -->
+                        <div class="slide">
+                            <div class="testimonial-box">
+                                <p class="testimonial-text">“The chair feels premium and very easy to use. Definitely coming back for more chairs when needed!”</p>
+                                <div class="testimonial-name">— Ryan Cheong</div>
+                            </div>
+                        </div>
+            
+                    </div>
+                </div>
+            </section>
+            
+            
+            <script>
+            let index = 0;
+            const slides = document.getElementById("slides");
+            const totalSlides = 3;
+            
+            setInterval(() => {
+                index++;
+                if (index >= totalSlides) {
+                    index = 0;
+                }
+                slides.style.transform = `translateX(-${index * 100}%)`;
+            }, 3500);
+            </script>
+            <!--Testimonial结尾-->
+
+
+
+<section id="contact" style="text-align:center; padding:30px;">
+    <h2>Contact Us</h2>
+    <p>Email: tanxuankai123@gmail.com</p>
+    <p>Phone: 017-5315796</p>
+</section>
+
+<footer>
+    Copyright &copy; Powered by 2026 YONG HENG GLOBAL TRADING SDN BHD | <br>
+    202601027239 (1689335-A)
+</footer>
+
+</body>
+</html>
